@@ -1,0 +1,88 @@
+{
+  "crawl_metadata": {
+    "seed_url": "https://example-store.com/",
+    "timestamp": "2026-06-08T14:13:52.671623",
+    "total_pages_crawled": 15,
+    "algorithm": "BFS (Breadth-First Search)"
+  },
+  "url_quality_distribution": {
+    "high": 8,
+    "medium": 1,
+    "low": 6
+  },
+  "url_category_breakdown": {
+    "product_page": 3,
+    "article_blog": 2,
+    "about_contact": 2,
+    "homepage": 1,
+    "pagination": 1,
+    "tag_category": 1,
+    "login_auth": 1,
+    "session_tracking": 1,
+    "documentation": 1,
+    "archive_date": 1,
+    "feed_xml": 1
+  },
+  "crawl_recommendations": {
+    "INCLUDE_high_value": 7,
+    "EXCLUDE_low_value": 6,
+    "REMOVE_broken": 1,
+    "REVIEW_manual": 1
+  },
+  "seo_health": {
+    "avg_seo_score": 53.7,
+    "pages_below_50": 6,
+    "pages_above_80": 5
+  },
+  "content_health": {
+    "avg_content_score": 55.0,
+    "thin_content_pages": 6
+  },
+  "regex_rules_fired": {
+    "pagination": 1,
+    "session_tracking": 1,
+    "tag_category": 1,
+    "feed_xml": 1,
+    "archive_date": 1,
+    "login_auth": 1,
+    "product_page": 3,
+    "article_blog": 2,
+    "about_contact": 2,
+    "documentation": 1,
+    "homepage": 1
+  },
+  "top_seo_issues": [
+    {
+      "url": "https://example-store.com/blog/top-10-gadgets-2025",
+      "issue": "Missing structured data (JSON-LD)"
+    },
+    {
+      "url": "https://example-store.com/page/2",
+      "issue": "Missing meta description | Missing H1 tag | Missing canonical tag | Missing Open Graph tags"
+    },
+    {
+      "url": "https://example-store.com/tag/electronics",
+      "issue": "Missing meta description | Missing canonical tag | Missing Open Graph tags"
+    },
+    {
+      "url": "https://example-store.com/login",
+      "issue": "Missing canonical tag | Missing Open Graph tags"
+    },
+    {
+      "url": "https://example-store.com/about",
+      "issue": "Missing structured data (JSON-LD)"
+    },
+    {
+      "url": "https://example-store.com/products/laptop?utm_source=google&utm_medium=cpc",
+      "issue": "URL contains tracking parameters (UTM) \u2014 canonical should point to clean URL"
+    },
+    {
+      "url": "https://example-store.com/docs/user-guide",
+      "issue": "Missing Open Graph tags | Missing structured data (JSON-LD)"
+    },
+    {
+      "url": "https://example-store.com/archive/2023/01",
+      "issue": "Missing meta description | Missing canonical tag | Missing Open Graph tags"
+    }
+  ]
+}

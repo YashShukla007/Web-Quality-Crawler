@@ -1,0 +1,4 @@
+rgx/
+__pycache__/
+*.pyc
+reports/ 
